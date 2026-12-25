@@ -1,5 +1,7 @@
 # dealii-internodes
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25633319.svg)](https://doi.org/10.5281/zenodo.25633319)
+
 A parallel [deal.II](https://www.dealii.org/) implementation of the
 **INTERNODES** method for coupling PDEs across non-conforming subdomain
 interfaces (non-matching meshes, different polynomial degrees, and
@@ -113,6 +115,20 @@ If you use this code, please cite:
             Non-Conforming Interface Coupling: Accuracy and Scalability Analysis},
   note   = {Submitted},
   year   = {2026}
+}
+```
+
+and the archived version of the code used in the paper:
+
+```bibtex
+@software{Zacchei2026dealiiinternodes,
+  author    = {Zacchei, Filippo and Dall'Olio, Agnese and Bucelli, Michele and
+               Africa, Pasquale Claudio and Gervasio, Paola},
+  title     = {dealii-internodes},
+  version   = {1.0},
+  publisher = {Zenodo},
+  year      = {2026},
+  doi       = {10.5281/zenodo.25633320}
 }
 ```
 

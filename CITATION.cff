@@ -9,6 +9,16 @@ abstract: >-
 type: software
 license: LGPL-3.0-or-later
 repository-code: "https://github.com/filippozacchei/dealii-internodes"
+version: "1.0"
+date-released: 2026-12-25
+doi: 10.5281/zenodo.25633320
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25633320
+    description: "Version 1.0 (the code and results of the paper)"
+  - type: doi
+    value: 10.5281/zenodo.25633319
+    description: "All versions (resolves to the latest)"
 authors:
   - family-names: Zacchei
     given-names: Filippo
