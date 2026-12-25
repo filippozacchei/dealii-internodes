@@ -1,0 +1,55 @@
+=== dealii-internodes: coupled_diffusion example ===
+Parameter file: /Users/filippozacchei/COde/INTERNodes/dealii-internodes/reproduce/results/accuracy/local-gmsh/hyb_hexmaster_p2_k5.prm
+Read slave mesh from /Users/filippozacchei/COde/INTERNodes/dealii-internodes/reproduce/meshes/slave_h1_8.msh: 19483 tetrahedra.
+RBF radii: master 0.541266, slave 1.00947
+Building master subproblem...
+Assembling RBF sparsity pattern...
+Assembling RBF matrix Phi...
+  Phi: n=4225 nnz=3146529 density=0.17627 solver=scalapack | setup 74.0863s | scaling solve 0 its, 0.00421979s
+Building slave subproblem...
+Assembling RBF sparsity pattern...
+Assembling RBF matrix Phi...
+  Phi: n=1293 nnz=781563 density=0.467484 solver=scalapack | setup 1.04691s | scaling solve 0 its, 0.000471708s
+Coupling master and slave...
+Solving...
+Step 0: assembling system matrices
+Step 1: solving for u^(f)
+Step 2: computing interface residual chi
+Step 3: solving S*lambda = chi
+Step 4: solving for u^(lambda)
+GMRES converged in 18 iterations.
+Broken H1 error vs. exact solution: 0.0700985
+
+
++-----------------------------------------------------------+------------+------------+
+| Total wallclock time elapsed since start                  |      99.5s |            |
+|                                                           |            |            |
+| Section                                       | no. calls |  wall time | % of total |
++-----------------------------------------------+-----------+------------+------------+
+| Schur preconditioner: apply                   |        19 |        10s |        10% |
+| interpolate: evaluate at points               |        38 |    0.0366s |         0% |
+| interpolate: solve Phi                        |        38 |     0.103s |       0.1% |
+| interpolateResidual: solve M_gamma            |        19 |   0.00505s |         0% |
+| normal derivative                             |        38 |   0.00223s |         0% |
+| Assembly Preconditioner                       |         1 |     0.879s |      0.88% |
+| Setup destination points                      |         2 |    0.0606s |         0% |
+| Step 0: assembly (master/slave)               |         1 |     0.642s |      0.64% |
+| Step 0: assembly (preconditioners)            |         1 |     0.524s |      0.53% |
+| Step 0: homogeneous-phase data update         |         2 |   0.00321s |         0% |
+| Step 1: u^(f) on master/slave                 |         1 |      0.55s |      0.55% |
+| Step 2: interface residual chi                |         1 |   0.00288s |         0% |
+| Step 3 (GMRES): Q21 interpolation             |        18 |     0.103s |       0.1% |
+| Step 3 (GMRES): residual computation          |        18 |    0.0382s |         0% |
+| Step 3 (GMRES): subdomain solves              |        18 |      10.1s |        10% |
+| Step 3: interface solve (total)               |         1 |      21.3s |        21% |
+| Step 3a: initialize Schur preconditioner      |         1 |     0.176s |      0.18% |
+| Step 3b: solve S lambda = chi                 |         1 |      20.2s |        20% |
+| Step 4: u^(lambda) on master/slave            |         1 |     0.553s |      0.56% |
+| driver: solve()                               |         1 |      23.6s |        24% |
+| setup: RBF operators (Phi, AMG, scaling)      |         2 |      75.4s |        76% |
+| setup: interface-DoFs-last renumbering        |         2 |   0.00903s |         0% |
+| setup: subproblem (DoFs, interface, matrices) |         2 |      75.8s |        76% |
+| step_rhs: f_k - A_{k,Gamma_k} lambda_k        |        40 |   0.00683s |         0% |
+| subdomain linear solve                        |        40 |      11.1s |        11% |
++-----------------------------------------------+-----------+------------+------------+
+

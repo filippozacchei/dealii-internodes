@@ -1,0 +1,68 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "dealii-internodes"
+abstract: >-
+  A deal.II implementation of the INTERNODES method for coupling PDE
+  solutions across non-conforming subdomain interfaces, with Lagrange and
+  rescaled localized radial-basis-function (RL-RBF) interpolation and a
+  preconditioned, matrix-free Schur-complement solver.
+type: software
+license: LGPL-3.0-or-later
+repository-code: "https://github.com/filippozacchei/dealii-internodes"
+authors:
+  - family-names: Zacchei
+    given-names: Filippo
+  - family-names: "Dall'Olio"
+    given-names: Agnese
+  - family-names: Bucelli
+    given-names: Michele
+  - family-names: Africa
+    given-names: Pasquale Claudio
+  - family-names: Gervasio
+    given-names: Paola
+keywords:
+  - INTERNODES
+  - non-conforming interfaces
+  - domain decomposition
+  - radial basis functions
+  - deal.II
+  - parallel computing
+preferred-citation:
+  type: article
+  title: "A Parallel Implementation of the INTERNODES Method for Non-Conforming Interface Coupling: Accuracy and Scalability Analysis"
+  authors:
+    - family-names: Zacchei
+      given-names: Filippo
+    - family-names: "Dall'Olio"
+      given-names: Agnese
+    - family-names: Bucelli
+      given-names: Michele
+    - family-names: Africa
+      given-names: Pasquale Claudio
+    - family-names: Gervasio
+      given-names: Paola
+  year: 2026
+  status: submitted
+references:
+  - type: article
+    title: "lifex: A flexible, high performance library for the numerical solution of complex finite element problems"
+    authors:
+      - family-names: Africa
+        given-names: Pasquale Claudio
+    journal: SoftwareX
+    volume: 20
+    start: 101252
+    year: 2022
+    doi: 10.1016/j.softx.2022.101252
+  - type: article
+    title: "The lifex library version 2.0"
+    authors:
+      - family-names: Bucelli
+        given-names: Michele
+    journal: ACM Transactions on Mathematical Software
+    volume: 51
+    issue: 4
+    start: "28:1"
+    end: "28:10"
+    year: 2025
+    doi: 10.1145/3748817

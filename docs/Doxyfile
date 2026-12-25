@@ -1,0 +1,27 @@
+# Doxygen configuration of the API reference. Run from the repository root:
+#   doxygen docs/Doxyfile        # writes docs/html/index.html
+PROJECT_NAME           = "dealii-internodes"
+PROJECT_BRIEF          = "Parallel INTERNODES coupling for non-conforming interfaces, built on deal.II"
+OUTPUT_DIRECTORY       = docs
+HTML_OUTPUT            = html
+GENERATE_LATEX         = NO
+INPUT                  = README.md \
+                         docs/implementation.md \
+                         reproduce/README.md \
+                         reproduce/CLUSTER_SETUP.md \
+                         include/internodes \
+                         examples/coupled_diffusion/coupled_diffusion.cpp
+FILE_PATTERNS          = *.hpp *.cpp *.md
+USE_MDFILE_AS_MAINPAGE = README.md
+IMAGE_PATH             = docs
+STRIP_FROM_PATH        = .
+STRIP_FROM_INC_PATH    = include
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = NO
+EXTRACT_STATIC         = YES
+SOURCE_BROWSER         = YES
+USE_MATHJAX            = YES
+HAVE_DOT               = NO
+GENERATE_TREEVIEW      = YES
+QUIET                  = YES
+WARN_IF_UNDOCUMENTED   = NO

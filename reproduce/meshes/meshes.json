@@ -1,0 +1,167 @@
+{
+  "gmsh_version": "4.13.1",
+  "meshes": {
+    "slave_h1_1.msh": {
+      "side": "slave",
+      "box": [
+        [
+          0.0,
+          -1,
+          -1
+        ],
+        [
+          2.0,
+          1,
+          1
+        ]
+      ],
+      "target_size": 1.0,
+      "n_nodes": 45,
+      "n_tetrahedra": 100
+    },
+    "slave_h1_2.msh": {
+      "side": "slave",
+      "box": [
+        [
+          0.0,
+          -1,
+          -1
+        ],
+        [
+          2.0,
+          1,
+          1
+        ]
+      ],
+      "target_size": 0.5,
+      "n_nodes": 148,
+      "n_tetrahedra": 412
+    },
+    "slave_h1_4.msh": {
+      "side": "slave",
+      "box": [
+        [
+          0.0,
+          -1,
+          -1
+        ],
+        [
+          2.0,
+          1,
+          1
+        ]
+      ],
+      "target_size": 0.25,
+      "n_nodes": 719,
+      "n_tetrahedra": 2764
+    },
+    "slave_h1_8.msh": {
+      "side": "slave",
+      "box": [
+        [
+          0.0,
+          -1,
+          -1
+        ],
+        [
+          2.0,
+          1,
+          1
+        ]
+      ],
+      "target_size": 0.125,
+      "n_nodes": 4109,
+      "n_tetrahedra": 19483
+    },
+    "slave_h1_16.msh": {
+      "side": "slave",
+      "box": [
+        [
+          0.0,
+          -1,
+          -1
+        ],
+        [
+          2.0,
+          1,
+          1
+        ]
+      ],
+      "target_size": 0.0625,
+      "n_nodes": 27565,
+      "n_tetrahedra": 149377
+    },
+    "master_h1_2.msh": {
+      "side": "master",
+      "box": [
+        [
+          -2.0,
+          -1,
+          -1
+        ],
+        [
+          0.0,
+          1,
+          1
+        ]
+      ],
+      "target_size": 0.5,
+      "n_nodes": 148,
+      "n_tetrahedra": 413
+    },
+    "master_h1_4.msh": {
+      "side": "master",
+      "box": [
+        [
+          -2.0,
+          -1,
+          -1
+        ],
+        [
+          0.0,
+          1,
+          1
+        ]
+      ],
+      "target_size": 0.25,
+      "n_nodes": 713,
+      "n_tetrahedra": 2728
+    },
+    "master_h1_8.msh": {
+      "side": "master",
+      "box": [
+        [
+          -2.0,
+          -1,
+          -1
+        ],
+        [
+          0.0,
+          1,
+          1
+        ]
+      ],
+      "target_size": 0.125,
+      "n_nodes": 4124,
+      "n_tetrahedra": 19598
+    },
+    "master_h1_16.msh": {
+      "side": "master",
+      "box": [
+        [
+          -2.0,
+          -1,
+          -1
+        ],
+        [
+          0.0,
+          1,
+          1
+        ]
+      ],
+      "target_size": 0.0625,
+      "n_nodes": 27493,
+      "n_tetrahedra": 148913
+    }
+  }
+}
