@@ -1,5 +1,9 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the paper below."
+message: >-
+  If you use this software, please cite the paper (Zacchei et al., A Parallel
+  Implementation of the INTERNODES Method for Non-Conforming Interface
+  Coupling: Accuracy and Scalability Analysis, submitted, 2026) and the
+  archived version of the code (doi:10.5281/zenodo.25633320).
 title: "dealii-internodes"
 abstract: >-
   A deal.II implementation of the INTERNODES method for coupling PDE
